@@ -16,14 +16,18 @@ export default function Footer() {
             </p>
             <div className="flex space-x-4">
               <a 
-                href="#" 
+                href="https://github.com/Devante05" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300"
                 aria-label="GitHub"
               >
                 <span className="text-sm font-bold">GH</span>
               </a>
               <a 
-                href="#" 
+                href="https://www.linkedin.com/in/devante-williams" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300"
                 aria-label="LinkedIn"
               >

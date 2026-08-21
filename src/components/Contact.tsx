@@ -120,16 +120,20 @@ export default function Contact() {
                 <h4 className="text-white font-semibold mb-4">Follow Me</h4>
                 <div className="flex space-x-4">
                   <a 
-                    href="#" 
+                    href="https://github.com/Devante05" 
                     className="w-12 h-12 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300"
                     aria-label="GitHub"
+                    target="_blank"
+                    rel="noopener noreferrer"
                   >
                     <span className="font-bold">GH</span>
                   </a>
                   <a 
-                    href="#" 
+                    href="https://www.linkedin.com/in/devante-williams" 
                     className="w-12 h-12 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300"
                     aria-label="LinkedIn"
+                    target="_blank"
+                    rel="noopener noreferrer"
                   >
                     <span className="font-bold">LI</span>
                   </a>

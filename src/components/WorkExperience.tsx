@@ -1,23 +1,35 @@
 export default function WorkExperience() {
   const experiences = [
     {
+      title: 'Software Developer',
+      company: 'Bumperactive, Inc.',
+      location: 'Remote',
+      period: 'March 2026 - Present',
+      responsibilities: [
+        'Build and maintain custom BigCommerce storefronts for political campaigns using the Stencil framework and Handlebars templating',
+        'Architecting a React-based client onboarding platform that captures campaign details, logo uploads, and storefront theme preferences',
+        'Built a real-time brand customizer enabling clients to configure colors and fonts with live storefront preview',
+        'Created CI/CD pipelines to automate storefront deployments and platform releases',
+        'Integrated Supabase for relational data storage, asset management, and serverless Edge Functions',
+        'Implemented type-safe form validation and data flows using Zod schemas and TanStack Query',
+        'Developed a reusable component library with shadcn/ui for design consistency and accessibility'
+      ]
+    },
+    {
       title: 'Continuous Operations Software Engineer',
       company: 'Gerson Lehrman Group',
       location: 'Austin, TX',
-      period: '06/2021 - 10/2025',
+      period: 'June 2021 - October 2025',
       responsibilities: [
-        'Develop and maintain frontend and backend software solutions to enhance application features and performance',
-        'Lead and architect critical infrastructure projects, including designing and implementing a comprehensive healthchecking system for ECS scheduled tasks that provided real-time alerting when cron jobs failed to execute or encountered runtime errors. Built sophisticated auto-remediation capabilities to automatically retry missed job executions and unlock jobs that became stuck due to failed lock mechanisms',
-        'Resolve tickets related to application bugs and errors, implementing optimal software solutions',
-        'Utilize CI/CD tooling for seamless integration and deployment processes',
-        'Apply extensive knowledge of AWS Cloud environments and tools',
-        'Demonstrate expertise in version control systems, particularly Git, ensuring efficient code collaboration and management',
-        'Familiarity with container orchestration systems and microservices architecture',
-        'Employ server and application monitoring systems to ensure high performance and reliability',
-        'Contribute to configuration management and server automation',
-        'Collaborate with cross-functional teams, gathering requirements and studying systems flow to develop tailored software solutions',
-        'Prepare and present system specifications, standards, and programming to stakeholders',
-        'Analyze and summarize development and service issues, providing valuable insights and recommendations'
+        'Architected ECS scheduled task healthcheck system monitoring 50+ critical cron jobs, reducing undetected failures from ~15% to <1%',
+        'Designed auto-remediation service achieving 78% autonomous resolution rate and eliminating 200+ manual interventions per quarter',
+        'Built distributed lock management system reducing job execution failures due to stuck locks by 92%',
+        'Developed and maintained frontend (React, Angular, Vue) and backend (Node.js, Python) applications serving 10,000+ daily active users',
+        'Resolved 150+ production tickets maintaining 99.7% uptime SLA',
+        'Implemented CI/CD pipelines using AWS CodePipeline and GitHub Actions, reducing deployment time by 60%',
+        'Leveraged AWS services (EC2, ECS, Lambda, DynamoDB, S3) to build scalable microservices architecture supporting 3x traffic growth',
+        'Utilized Terraform for infrastructure as code managing 200+ cloud resources across multiple environments',
+        'Integrated monitoring using Observe and Sumo Logic, reducing incident response time by 65%'
       ]
     }
   ]

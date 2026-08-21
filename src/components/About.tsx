@@ -16,19 +16,21 @@ export default function About() {
             {/* Text content */}
             <div className="space-y-6">
               <p className="text-lg text-gray-300 leading-relaxed">
-                Results-driven Full Stack Engineer with a proven record of delivering high-quality applications. 
-                Experienced in frontend and backend development using modern frameworks and databases.
+                Full Stack Software Engineer with 6+ years of experience architecting and delivering 
+                scalable cloud-native applications and AI-powered automation systems.
               </p>
               
               <p className="text-lg text-gray-300 leading-relaxed">
-                Skilled in automation and integrating AI solutions to drive innovation where it adds value. 
-                Strong problem-solving and algorithmic abilities, committed to building impactful and efficient solutions.
+                Proven track record of designing critical infrastructure systems that improved operational 
+                reliability by 40% and reduced incident response time by 65%. Specialized in AWS cloud 
+                architecture, microservices, AI agent orchestration, and building automated solutions 
+                that enhance system resilience and team productivity.
               </p>
 
               {/* Key stats */}
               <div className="grid grid-cols-2 gap-6 mt-8">
                 <div className="crypto-card text-center">
-                  <div className="text-3xl font-bold crypto-text-glow mb-2">5+</div>
+                  <div className="text-3xl font-bold crypto-text-glow mb-2">6+</div>
                   <div className="text-sm text-gray-400">Years Experience</div>
                 </div>
                 <div className="crypto-card text-center">
@@ -51,7 +53,7 @@ export default function About() {
                 </div>
                 
                 <h3 className="text-2xl font-bold text-white">Devante Williams</h3>
-                <p className="text-crypto-accent font-semibold">Full Stack Developer</p>
+                <p className="text-crypto-accent font-semibold">Full Stack Software Engineer | AI Systems & Automation</p>
                 
                 {/* Social links */}
                 <div className="flex justify-center space-x-4 pt-4">

@@ -24,15 +24,15 @@ const skillCategories = [
     ]
   },
   {
-    title: 'Database',
-    icon: '🗄️',
+    title: 'AI / LLM',
+    icon: '🤖',
     skills: [
-      { name: 'PostgreSQL', level: 88 },
-      { name: 'MongoDB', level: 85 },
-      { name: 'Redis', level: 78 },
-      { name: 'DynamoDB', level: 85 },
-      { name: 'MySQL', level: 82 },
-      { name: 'Firebase', level: 80 }
+      { name: 'OpenAI API', level: 90 },
+      { name: 'Anthropic Claude', level: 88 },
+      { name: 'LangChain', level: 82 },
+      { name: 'Vercel AI SDK', level: 85 },
+      { name: 'Agent Orchestration', level: 87 },
+      { name: 'Cursor / Claude Code', level: 92 }
     ]
   },
   {

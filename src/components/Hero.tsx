@@ -29,9 +29,9 @@ export default function Hero() {
 
           {/* Subheading */}
           <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto">
-            Crafting innovative solutions with modern technologies.
+            Architecting scalable cloud-native applications and AI-powered automation systems.
             <br />
-            <span className="text-crypto-accent">Building the future, one line of code at a time.</span>
+            <span className="text-crypto-accent">Building the future with intelligent infrastructure.</span>
           </p>
 
           {/* CTA Buttons */}
@@ -80,7 +80,7 @@ export default function Hero() {
 
           {/* Tech stack preview */}
           <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-2xl mx-auto">
-            {['TypeScript', 'React', 'Node.js', 'Python'].map((tech, index) => (
+            {['TypeScript', 'React', 'Python', 'AI/LLM'].map((tech, index) => (
               <div 
                 key={tech} 
                 className="crypto-card text-center py-4 animate-slide-up"

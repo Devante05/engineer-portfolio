@@ -1,21 +1,31 @@
-// Dummy project data that can be easily edited
+// Project data - updated with latest resume information
 const projects = [
   {
     id: 1,
-    title: 'Small Business Website',
-    description: 'A fully responsive front-end commercial website built with React and TypeScript. Deployed using Vercel.',
-    technologies: ['TypeScript', 'React', 'Express', 'Vercel'],
+    title: 'Vantage AI',
+    description: 'AI-powered services platform delivering social media automation, website audits, and AI consulting. Architected a multi-agent Python backend with autonomous CEO, CFO, and CTO agents orchestrating business operations via SQLite-backed state management and Telegram bot integration. Built dual Vite/React frontends deployed on Vercel.',
+    technologies: ['React', 'TypeScript', 'Python', 'SQLite', 'Vercel', 'AI Agents'],
+    demoUrl: 'https://vantage-ai-azure.vercel.app',
+    githubUrl: 'https://github.com/Devante05/ai-business-v1',
+    image: '/images/projects/vantage-ai.png',
+    featured: true
+  },
+  {
+    id: 2,
+    title: 'ATX iPhone Repair',
+    description: 'Responsive business website for local iPhone repair service featuring appointment scheduling and service catalog. Built with React and TypeScript, deployed on Vercel.',
+    technologies: ['TypeScript', 'React', 'Vercel'],
     demoUrl: 'https://atx-iphone-repair.vercel.app/',
     githubUrl: 'https://github.com/Devante05/iphone-repair',
     image: '/images/projects/atx-iphone-repair.vercel.app.png',
     featured: true
   },
   {
-    id: 2,
-    title: 'Cryptocurrency Store',
-    description: 'A fully responsive client-side cryptocurrency store built with React, TypeScript and compiled using Vite. Deployed using Vercel.',
+    id: 3,
+    title: 'SyntraMarket Crypto Store',
+    description: 'Full-stack e-commerce platform with cryptocurrency payment integration and real-time price tracking. Built with React, TypeScript, and Vite.',
     technologies: ['TypeScript', 'React', 'Vite', 'Vercel'],
-    demoUrl: 'https://crypto-store-nine.vercel.app/',
+    demoUrl: 'https://crypto-store-nine.vercel.app',
     githubUrl: 'https://github.com/Devante05/crypto-store',
     image: '/images/projects/crypto-store-nine.vercel.app.png',
     featured: true
@@ -24,7 +34,6 @@ const projects = [
 
 export default function Projects() {
   const featuredProjects = projects.filter(project => project.featured)
-  // const otherProjects = projects.filter(project => !project.featured)
 
   return (
     <section id="projects" className="py-20 bg-gradient-to-b from-gray-900 to-black">
@@ -38,13 +47,13 @@ export default function Projects() {
           <div className="w-24 h-1 bg-gradient-to-r from-crypto-accent to-crypto-purple mx-auto mb-6"></div>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
             Here are some of my recent projects that showcase my skills in full-stack development, 
-            modern frameworks, and creative problem-solving.
+            AI systems, and creative problem-solving.
           </p>
         </div>
 
         {/* Featured projects */}
-        <div className="grid md:grid-cols-2 gap-8 mb-16">
-          {featuredProjects.map((project, _index) => (
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          {featuredProjects.map((project) => (
             <div 
               key={project.id} 
               className="crypto-card group hover:scale-105 transition-all duration-300"
@@ -96,69 +105,6 @@ export default function Projects() {
             </div>
           ))}
         </div>
-
-        {/* Other projects */}
-        {/* <div>
-          <h3 className="text-3xl font-bold text-center mb-12">
-            <span className="text-white">Other</span>{' '}
-            <span className="crypto-text-glow">Projects</span>
-          </h3>
-          
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {otherProjects.map((project) => (
-              <div 
-                key={project.id} 
-                className="crypto-card group hover:border-crypto-green transition-all duration-300"
-              >
-                <div className="relative overflow-hidden rounded-lg mb-4">
-                  <img 
-                    src={project.image} 
-                    alt={project.title}
-                    className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
-                  />
-                </div>
-                
-                <h4 className="text-xl font-bold text-white mb-2">{project.title}</h4>
-                <p className="text-gray-300 text-sm mb-4 line-clamp-3">{project.description}</p>
-                
-                <div className="flex flex-wrap gap-1 mb-4">
-                  {project.technologies.slice(0, 3).map((tech, techIndex) => (
-                    <span 
-                      key={techIndex}
-                      className="px-2 py-1 bg-gray-800 text-gray-300 text-xs rounded"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                  {project.technologies.length > 3 && (
-                    <span className="px-2 py-1 bg-gray-800 text-gray-300 text-xs rounded">
-                      +{project.technologies.length - 3}
-                    </span>
-                  )}
-                </div>
-
-                <div className="flex space-x-2">
-                  <a 
-                    href={project.demoUrl} 
-                    className="flex-1 text-center py-2 px-3 border border-crypto-accent text-crypto-accent text-sm rounded hover:bg-crypto-accent hover:text-black transition-all duration-300"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Demo
-                  </a>
-                  <a 
-                    href={project.githubUrl} 
-                    className="flex-1 text-center py-2 px-3 bg-gray-800 text-gray-300 text-sm rounded hover:bg-gray-700 transition-all duration-300"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Code
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div> */}
 
         {/* Call to action */}
         <div className="text-center mt-16">
