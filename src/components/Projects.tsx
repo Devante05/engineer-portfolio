@@ -1,13 +1,23 @@
+type Project = {
+  id: number
+  title: string
+  description: string
+  technologies: string[]
+  demoUrl: string
+  githubUrl?: string
+  image: string
+  featured: boolean
+}
+
 // Project data - updated with latest resume information
-const projects = [
+const projects: Project[] = [
   {
     id: 1,
-    title: 'Vantage AI',
-    description: 'AI-powered services platform delivering social media automation, website audits, and AI consulting. Architected a multi-agent Python backend with autonomous CEO, CFO, and CTO agents orchestrating business operations via SQLite-backed state management and Telegram bot integration. Built dual Vite/React frontends deployed on Vercel.',
+    title: 'SPRX AI',
+    description: 'AI-powered services platform delivering social media automation, website audits, and AI consulting for creators and brands. Architected a multi-agent Python backend with autonomous CEO, CFO, and CTO agents orchestrating business operations via SQLite-backed state management and Telegram bot integration. Built dual Vite/React frontends deployed on Vercel.',
     technologies: ['React', 'TypeScript', 'Python', 'SQLite', 'Vercel', 'AI Agents'],
     demoUrl: 'https://vantage-ai-azure.vercel.app',
-    githubUrl: 'https://github.com/Devante05/ai-business-v1',
-    image: '/images/projects/vantage-ai.png',
+    image: '/images/projects/sprx-ai.png',
     featured: true
   },
   {
@@ -74,14 +84,16 @@ export default function Projects() {
                   >
                     Live Demo
                   </a>
-                  <a 
-                    href={project.githubUrl} 
-                    className="border border-crypto-accent text-crypto-accent py-2 px-4 rounded-lg text-sm hover:bg-crypto-accent hover:text-black transition-all duration-300"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    GitHub
-                  </a>
+                  {project.githubUrl && (
+                    <a 
+                      href={project.githubUrl} 
+                      className="border border-crypto-accent text-crypto-accent py-2 px-4 rounded-lg text-sm hover:bg-crypto-accent hover:text-black transition-all duration-300"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      GitHub
+                    </a>
+                  )}
                 </div>
               </div>
 
