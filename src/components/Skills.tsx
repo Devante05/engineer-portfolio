@@ -1,51 +1,97 @@
-const skillCategories = [
-  {
-    title: 'Frontend',
-    icon: '🎨',
-    skills: [
-      { name: 'React', level: 95 },
-      { name: 'TypeScript', level: 92 },
-      { name: 'Next.js', level: 88 },
-      { name: 'Vue.js', level: 82 },
-      { name: 'Tailwind CSS', level: 89 },
-      { name: 'HTML/CSS', level: 95 }
-    ]
-  },
+type SkillCategory = {
+  title: string
+  icon: string
+  skills: string[]
+}
+
+const skillCategories: SkillCategory[] = [
   {
     title: 'Backend',
     icon: '⚙️',
     skills: [
-      { name: 'Node.js', level: 91 },
-      { name: 'Python', level: 85 },
-      { name: 'Express.js', level: 88 },
-      { name: 'FastAPI', level: 80 },
-      { name: 'GraphQL', level: 75 },
-      { name: 'REST APIs', level: 92 }
+      'Node.js',
+      'Python',
+      'GraphQL',
+      'RESTful APIs',
+      'Microservices',
+      'Event-Driven Architecture',
+      'Distributed Systems',
+      'Supabase Edge Functions'
     ]
   },
   {
     title: 'AI / LLM',
     icon: '🤖',
     skills: [
-      { name: 'OpenAI API', level: 90 },
-      { name: 'Anthropic Claude', level: 88 },
-      { name: 'LangChain', level: 82 },
-      { name: 'Vercel AI SDK', level: 85 },
-      { name: 'Agent Orchestration', level: 87 },
-      { name: 'Cursor / Claude Code', level: 92 }
+      'OpenAI API',
+      'Anthropic Claude',
+      'LangChain',
+      'Vercel AI SDK',
+      'Multi-Agent Orchestration',
+      'Prompt Engineering',
+      'Claude Code',
+      'Cursor',
+      'GitHub Copilot',
+      'Codex'
     ]
   },
   {
-    title: 'DevOps & Tools',
+    title: 'Cloud & DevOps',
     icon: '🚀',
     skills: [
-      { name: 'Docker', level: 85 },
-      { name: 'AWS', level: 86 },
-      { name: 'Git', level: 95 },
-      { name: 'CI/CD', level: 80 },
-      { name: 'Terraform', level: 84 },
-      { name: 'Vercel', level: 90 }
+      'AWS',
+      'EC2',
+      'ECS',
+      'Lambda',
+      'SQS',
+      'SNS',
+      'DynamoDB',
+      'S3',
+      'CodePipeline',
+      'GCP',
+      'Docker',
+      'Terraform',
+      'Jenkins',
+      'GitHub Actions',
+      'CI/CD',
+      'Database Backup Automation',
+      'Vercel'
     ]
+  },
+  {
+    title: 'Languages',
+    icon: '💻',
+    skills: ['TypeScript', 'JavaScript', 'Python', 'SQL']
+  },
+  {
+    title: 'Databases',
+    icon: '🗄️',
+    skills: ['PostgreSQL (Supabase)', 'MySQL', 'DynamoDB', 'MongoDB', 'SQLite', 'S3']
+  },
+  {
+    title: 'Frontend',
+    icon: '🎨',
+    skills: ['React', 'Angular', 'Vue', 'Redux', 'TanStack Query', 'shadcn/ui', 'Handlebars']
+  },
+  {
+    title: 'Validation & Data',
+    icon: '✅',
+    skills: ['Zod', 'TanStack Query & Router']
+  },
+  {
+    title: 'Observability',
+    icon: '📊',
+    skills: ['Sentry', 'Observe', 'Sumo Logic', 'PagerDuty', 'Jest']
+  },
+  {
+    title: 'eCommerce',
+    icon: '🛒',
+    skills: ['Shopify', 'BigCommerce Stencil', 'Handlebars', 'BigCommerce API']
+  },
+  {
+    title: 'Practices',
+    icon: '🧭',
+    skills: ['Agile', 'TDD', 'Container Orchestration', 'Infrastructure as Code', 'AI-First Product Development']
   }
 ]
 
@@ -61,44 +107,32 @@ export default function Skills() {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-crypto-accent to-crypto-purple mx-auto mb-6"></div>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-            A comprehensive overview of my technical expertise and proficiency levels 
-            across various technologies and frameworks.
+            A comprehensive overview of my technical expertise across backend, cloud, AI, and full-stack development.
           </p>
         </div>
 
         {/* Skills grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {skillCategories.map((category, categoryIndex) => (
-            <div 
-              key={category.title} 
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {skillCategories.map((category) => (
+            <div
+              key={category.title}
               className="crypto-card group hover:border-crypto-green transition-all duration-300"
             >
               {/* Category header */}
-              <div className="text-center mb-6">
-                <div className="text-4xl mb-3">{category.icon}</div>
-                <h3 className="text-2xl font-bold text-white">{category.title}</h3>
+              <div className="flex items-center gap-3 mb-5">
+                <span className="text-2xl">{category.icon}</span>
+                <h3 className="text-xl font-bold text-white">{category.title}</h3>
               </div>
 
               {/* Skills list */}
-              <div className="space-y-4">
-                {category.skills.map((skill, skillIndex) => (
-                  <div key={skill.name} className="space-y-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-300 font-medium">{skill.name}</span>
-                      <span className="text-crypto-accent text-sm font-bold">{skill.level}%</span>
-                    </div>
-                    
-                    {/* Progress bar */}
-                    <div className="h-2 bg-gray-800 rounded-full overflow-hidden">
-                      <div 
-                        className="h-full bg-gradient-to-r from-crypto-accent to-crypto-green rounded-full transition-all duration-1000 ease-out"
-                        style={{
-                          width: `${skill.level}%`,
-                          animationDelay: `${categoryIndex * 0.2 + skillIndex * 0.1}s`
-                        }}
-                      ></div>
-                    </div>
-                  </div>
+              <div className="flex flex-wrap gap-2">
+                {category.skills.map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 bg-crypto-accent/10 text-crypto-accent text-sm rounded-full border border-crypto-accent/30 hover:bg-crypto-accent hover:text-black transition-colors duration-200"
+                  >
+                    {skill}
+                  </span>
                 ))}
               </div>
             </div>

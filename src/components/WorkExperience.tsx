@@ -1,39 +1,93 @@
-export default function WorkExperience() {
-  const experiences = [
-    {
-      title: 'Software Developer',
-      company: 'Bumperactive, Inc.',
-      location: 'Remote',
-      period: 'March 2026 - Present',
-      responsibilities: [
-        'Build and maintain custom BigCommerce storefronts for political campaigns using the Stencil framework and Handlebars templating',
-        'Architecting a React-based client onboarding platform that captures campaign details, logo uploads, and storefront theme preferences',
-        'Built a real-time brand customizer enabling clients to configure colors and fonts with live storefront preview',
-        'Created CI/CD pipelines to automate storefront deployments and platform releases',
-        'Integrated Supabase for relational data storage, asset management, and serverless Edge Functions',
-        'Implemented type-safe form validation and data flows using Zod schemas and TanStack Query',
-        'Developed a reusable component library with shadcn/ui for design consistency and accessibility'
-      ]
-    },
-    {
-      title: 'Continuous Operations Software Engineer',
-      company: 'Gerson Lehrman Group',
-      location: 'Austin, TX',
-      period: 'June 2021 - October 2025',
-      responsibilities: [
-        'Architected ECS scheduled task healthcheck system monitoring 50+ critical cron jobs, reducing undetected failures from ~15% to <1%',
-        'Designed auto-remediation service achieving 78% autonomous resolution rate and eliminating 200+ manual interventions per quarter',
-        'Built distributed lock management system reducing job execution failures due to stuck locks by 92%',
-        'Developed and maintained frontend (React, Angular, Vue) and backend (Node.js, Python) applications serving 10,000+ daily active users',
-        'Resolved 150+ production tickets maintaining 99.7% uptime SLA',
-        'Implemented CI/CD pipelines using AWS CodePipeline and GitHub Actions, reducing deployment time by 60%',
-        'Leveraged AWS services (EC2, ECS, Lambda, DynamoDB, S3) to build scalable microservices architecture supporting 3x traffic growth',
-        'Utilized Terraform for infrastructure as code managing 200+ cloud resources across multiple environments',
-        'Integrated monitoring using Observe and Sumo Logic, reducing incident response time by 65%'
-      ]
-    }
-  ]
+type ExperienceGroup = {
+  heading: string
+  bullets: string[]
+}
 
+type Experience = {
+  title: string
+  company: string
+  location: string
+  period: string
+  groups: ExperienceGroup[]
+}
+
+const experiences: Experience[] = [
+  {
+    title: 'Software Developer',
+    company: 'Bumperactive, Inc.',
+    location: 'Remote',
+    period: 'March 2026 - Present',
+    groups: [
+      {
+        heading: 'Backend & Platform Engineering',
+        bullets: [
+          'Integrated Supabase for relational data storage, asset management, and serverless Edge Functions that power backend business logic and pipeline orchestration; managed Row Level Security (RLS) policies enforcing data access control across client accounts.',
+          'Created and managed CI/CD pipelines automating storefront deployments and platform releases, ensuring consistent delivery across client environments.',
+          'Automated database backups end-to-end with GitHub Actions CI/CD, scheduling backups to run autonomously and protecting production data with zero manual intervention.',
+          'Implemented type-safe form validation and data flows with Zod schemas and TanStack Query, improving data integrity from client submission through warehouse fulfillment.'
+        ]
+      },
+      {
+        heading: 'AI-Accelerated Development',
+        bullets: [
+          'Embedded AI-assisted development workflows (Claude Code, Cursor, autonomous coding agents) to accelerate feature delivery, prototyping, and refactors across the platform.',
+          'Designed structured data pipelines feeding campaign data directly into manufacturing and warehouse fulfillment systems.'
+        ]
+      },
+      {
+        heading: 'Full-Stack & Frontend Engineering',
+        bullets: [
+          'Architecting a React-based client onboarding platform capturing campaign details, logo/artwork uploads, and storefront theme preferences — reducing campaign setup time.',
+          'Built a real-time brand customizer enabling clients to configure header, background, text, and hover colors plus font selections with live storefront preview, eliminating manual back-and-forth revision cycles.',
+          'Developed a reusable component library with shadcn/ui, ensuring design consistency and accessibility across all client-facing interfaces.'
+        ]
+      },
+      {
+        heading: 'eCommerce Storefront Development',
+        bullets: [
+          'Build and maintain custom BigCommerce storefronts for political campaigns using the Stencil framework and Handlebars templating, delivering end-to-end merchandise operations (t-shirts, yard signs, mugs, hats, buttons).',
+          "Translate campaign brand identities into fully configured storefronts, implementing custom color systems, typography, and layouts tailored to each candidate's visual requirements."
+        ]
+      }
+    ]
+  },
+  {
+    title: 'Continuous Operations Software Engineer',
+    company: 'Gerson Lehrman Group',
+    location: 'Austin, TX',
+    period: 'June 2021 - October 2025',
+    groups: [
+      {
+        heading: 'Backend & Distributed Systems',
+        bullets: [
+          'Architected and implemented an enterprise-wide ECS scheduled-task healthcheck system monitoring 50+ critical cron jobs, reducing undetected job failures from ~15% to under 1% and decreasing mean time to detection (MTTD) from 4 hours to under 5 minutes through real-time PagerDuty alerting.',
+          'Designed and deployed an intelligent auto-remediation service that automatically retried failed job executions and resolved deadlock conditions, achieving a 78% autonomous resolution rate and eliminating 200+ manual interventions per quarter.',
+          'Built a distributed lock management system with automatic recovery, reducing job failures due to stuck locks by 92% and improving scheduled-task reliability from 85% to 98.5%.',
+          'Reduced operational overhead by 50% through automated incident detection and self-healing capabilities, freeing engineering teams to focus on feature development.'
+        ]
+      },
+      {
+        heading: 'Cloud Architecture & DevOps',
+        bullets: [
+          'Leveraged AWS services (EC2, ECS, Lambda, DynamoDB, S3) to build a scalable microservices architecture supporting 3x traffic growth without infrastructure redesign.',
+          'Managed 200+ cloud resources across multiple environments using Terraform infrastructure as code with version-controlled configuration.',
+          'Integrated comprehensive monitoring with Observe and Sumo Logic, establishing dashboards and alerts that reduced incident response time by 65%.',
+          'Implemented CI/CD with AWS CodePipeline and GitHub Actions, cutting deployment time by 60% and increasing release frequency from weekly to daily.'
+        ]
+      },
+      {
+        heading: 'Full-Stack Development & Collaboration',
+        bullets: [
+          'Developed and maintained frontend (React, Angular, Vue) and backend (Node.js, Python) applications serving 10,000+ daily active users across business-critical platforms.',
+          'Resolved 150+ production tickets spanning application bugs and performance issues, maintaining a 99.7% uptime SLA through rapid root-cause analysis.',
+          'Partnered with product managers and designers to translate business needs into technical specifications for 20+ features; conducted code reviews and mentored junior engineers; presented architecture proposals to leadership.'
+        ]
+      }
+    ]
+  }
+]
+
+export default function WorkExperience() {
   return (
     <section id="experience" className="py-20 bg-gradient-to-b from-gray-900 to-black">
       <div className="container mx-auto px-4">
@@ -75,17 +129,23 @@ export default function WorkExperience() {
                 </div>
               </div>
 
-              {/* Responsibilities */}
-              <div>
-                <h4 className="text-lg font-semibold text-white mb-4">Key Responsibilities & Achievements:</h4>
-                <ul className="space-y-3">
-                  {exp.responsibilities.map((responsibility, respIndex) => (
-                    <li key={respIndex} className="flex items-start gap-3">
-                      <div className="w-2 h-2 bg-crypto-accent rounded-full mt-2 flex-shrink-0"></div>
-                      <span className="text-gray-300 leading-relaxed">{responsibility}</span>
-                    </li>
-                  ))}
-                </ul>
+              {/* Responsibilities by area */}
+              <div className="space-y-6">
+                {exp.groups.map((group) => (
+                  <div key={group.heading}>
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-crypto-accent mb-3">
+                      {group.heading}
+                    </h4>
+                    <ul className="space-y-3">
+                      {group.bullets.map((bullet, bulletIndex) => (
+                        <li key={bulletIndex} className="flex items-start gap-3">
+                          <div className="w-2 h-2 bg-crypto-accent rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-gray-300 leading-relaxed">{bullet}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
             </div>
           ))}
@@ -105,7 +165,7 @@ export default function WorkExperience() {
             <div className="text-3xl mb-4">🚀</div>
             <h4 className="text-xl font-bold text-white mb-2">DevOps Focused</h4>
             <p className="text-gray-300">
-              Strong background in CI/CD, cloud infrastructure, and automated deployment processes
+              Strong background in CI/CD, cloud infrastructure, and autonomous database backup automation with GitHub Actions
             </p>
           </div>
 

@@ -16,15 +16,15 @@ export default function About() {
             {/* Text content */}
             <div className="space-y-6">
               <p className="text-lg text-gray-300 leading-relaxed">
-                Full Stack Software Engineer with 6+ years of experience architecting and delivering 
-                scalable cloud-native applications and AI-powered automation systems.
+                Backend-focused Software Engineer with 6+ years building scalable, cloud-native backend 
+                systems, distributed services, and AI-powered automation.
               </p>
               
               <p className="text-lg text-gray-300 leading-relaxed">
-                Proven track record of designing critical infrastructure systems that improved operational 
-                reliability by 40% and reduced incident response time by 65%. Specialized in AWS cloud 
-                architecture, microservices, AI agent orchestration, and building automated solutions 
-                that enhance system resilience and team productivity.
+                Specialized in AWS architecture, microservices, event-driven systems, and LLM / AI-agent 
+                orchestration, with a track record of improving operational reliability by 40% and cutting 
+                incident response time by 65%. Combines deep backend and infrastructure expertise with the 
+                full-stack ability to deliver production React frontends.
               </p>
 
               {/* Key stats */}
@@ -34,8 +34,8 @@ export default function About() {
                   <div className="text-sm text-gray-400">Years Experience</div>
                 </div>
                 <div className="crypto-card text-center">
-                  <div className="text-3xl font-bold crypto-text-glow mb-2">50+</div>
-                  <div className="text-sm text-gray-400">Projects Completed</div>
+                  <div className="text-3xl font-bold crypto-text-glow mb-2">40%</div>
+                  <div className="text-sm text-gray-400">Reliability Improvement</div>
                 </div>
               </div>
             </div>
@@ -53,14 +53,14 @@ export default function About() {
                 </div>
                 
                 <h3 className="text-2xl font-bold text-white">Devante Williams</h3>
-                <p className="text-crypto-accent font-semibold">Full Stack Software Engineer | AI Systems & Automation</p>
+                <p className="text-crypto-accent font-semibold">Backend Software Engineer | AI & Cloud Systems | Full-Stack Development</p>
                 
                 {/* Social links */}
                 <div className="flex justify-center space-x-4 pt-4">
                   <a href="https://github.com/Devante05" className="w-10 h-10 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300">
                     <span className="text-sm font-bold">GH</span>
                   </a>
-                  <a href="https://www.linkedin.com/in/devante-williams-" className="w-10 h-10 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300">
+                  <a href="https://www.linkedin.com/in/devante-williams" className="w-10 h-10 border border-crypto-accent rounded-full flex items-center justify-center hover:bg-crypto-accent hover:text-black transition-all duration-300">
                     <span className="text-sm font-bold">LI</span>
                   </a>
                 </div>

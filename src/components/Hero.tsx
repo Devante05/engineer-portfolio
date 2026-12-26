@@ -29,9 +29,9 @@ export default function Hero() {
 
           {/* Subheading */}
           <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto">
-            Architecting scalable cloud-native applications and AI-powered automation systems.
+            Building scalable cloud-native backends, distributed systems, and AI-powered automation.
             <br />
-            <span className="text-crypto-accent">Building the future with intelligent infrastructure.</span>
+            <span className="text-crypto-accent">Backend-focused. Cloud-native. AI-driven.</span>
           </p>
 
           {/* CTA Buttons */}
@@ -80,7 +80,7 @@ export default function Hero() {
 
           {/* Tech stack preview */}
           <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-2xl mx-auto">
-            {['TypeScript', 'React', 'Python', 'AI/LLM'].map((tech, index) => (
+            {['TypeScript', 'Python', 'AWS', 'AI / LLM'].map((tech, index) => (
               <div 
                 key={tech} 
                 className="crypto-card text-center py-4 animate-slide-up"
