@@ -14,9 +14,9 @@ const projects: Project[] = [
   {
     id: 1,
     title: 'SPRX AI',
-    description: 'AI-powered services platform delivering social media automation, website audits, and AI consulting for creators and brands. Architected a multi-agent Python backend with autonomous CEO, CFO, and CTO agents orchestrating business operations via SQLite-backed state management and Telegram bot integration. Built dual Vite/React frontends deployed on Vercel.',
-    technologies: ['React', 'TypeScript', 'Python', 'SQLite', 'Vercel', 'AI Agents'],
-    demoUrl: 'https://vantage-ai-azure.vercel.app',
+    description: 'AI-powered services platform for creators and brands — AI agents handle content scheduling, trend scraping, AI video generation, website audits, SEO optimization, and custom workflow automation. Architected a multi-agent Python backend with autonomous CEO, CFO, and CTO agents orchestrating business operations via SQLite-backed state management and Telegram bot integration. Built dual Vite/React frontends deployed on Vercel with serverless API routes for lead capture and audit delivery.',
+    technologies: ['React', 'Vite', 'Python', 'SQLite', 'Vercel', 'AI Agents'],
+    demoUrl: 'https://sprx-ai.vercel.app',
     image: '/images/projects/sprx-ai.png',
     featured: true
   },
