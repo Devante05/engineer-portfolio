@@ -48,6 +48,16 @@ const projects: Project[] = [
     demoUrl: 'https://slushed-society.vercel.app',
     image: '/images/projects/slushed-society.png',
     featured: true
+  },
+  {
+    id: 5,
+    title: 'Amexi Detailing',
+    description: 'Premium mobile car detailing website for an Austin, TX business, featuring service and package menus, a photo gallery, process and review sections, and a booking form with click-to-call contact. Built with React, TypeScript, Vite, and Tailwind CSS with a custom dark theme, scroll-reveal animations, and reduced-motion accessibility.',
+    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Vercel'],
+    demoUrl: 'https://amexi-detailing.vercel.app',
+    githubUrl: 'https://github.com/Devante05/amexi-detailing',
+    image: '/images/projects/amexi-detailing.png',
+    featured: true
   }
 ]
 
