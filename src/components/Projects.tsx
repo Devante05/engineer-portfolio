@@ -39,6 +39,15 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/Devante05/crypto-store',
     image: '/images/projects/crypto-store-nine.vercel.app.png',
     featured: true
+  },
+  {
+    id: 4,
+    title: 'Slushed Society',
+    description: 'Mobile-first storefront and operations dashboard for a small-batch, zero-proof frozen daiquiri pickup business. Guests browse flavors, build a cart, and check out without an account to reserve a 15-minute pickup window. Staff manage live tickets, order status transitions, frozen stock, and batch publishing, while owners configure menu pricing, pickup capacity, closures, staff accounts, and daily sales reports. Includes transactional stock allocation, idempotent checkout with price-change and conflict handling, and private receipt tracking.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL', 'Vercel'],
+    demoUrl: 'https://slushed-society.vercel.app',
+    image: '/images/projects/slushed-society.png',
+    featured: true
   }
 ]
 
