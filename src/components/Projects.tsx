@@ -58,6 +58,16 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/Devante05/amexi-detailing',
     image: '/images/projects/amexi-detailing.png',
     featured: true
+  },
+  {
+    id: 6,
+    title: 'Williams Carpet Cleaning',
+    description: 'Marketing website and online booking platform for an Austin, TX carpet cleaning business, featuring transparent per-room pricing, add-ons, a MapLibre service-area map, reviews, and a booking flow with live arrival-window availability and server-recomputed quotes. Includes a Supabase-authenticated owner dashboard for confirming, declining, or completing bookings and managing blocked dates, with Resend email notifications. Built with Next.js, React, TypeScript, Tailwind CSS, and Supabase.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vercel'],
+    demoUrl: 'https://carpet-cleaner-theta.vercel.app',
+    githubUrl: 'https://github.com/Devante05/carpet-cleaner',
+    image: '/images/projects/williams-carpet-cleaning.png',
+    featured: true
   }
 ]
 
